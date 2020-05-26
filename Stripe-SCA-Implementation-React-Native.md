@@ -133,7 +133,8 @@ Once Payment Intent is created it will return client_secret which you will use i
 # Confirm Payment Intent (Client-Side)
 This is the final step which will confirm your payment.
 
-```const confirmPaymentIntent =await stripe.confirmPaymentIntent({ 
+```
+const confirmPaymentIntent =await stripe.confirmPaymentIntent({ 
     clientSecret:"CLIENT SECRET FROM SERVER PAYMENT INTENT ",
     paymentMethodId:"PAYMENT METHOD ID "
    payment_method: {
